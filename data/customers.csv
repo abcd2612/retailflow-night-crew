@@ -1,0 +1,6 @@
+customer_id,name,email,country,updated_at
+C001,Asha Rao,asha.rao@example.com,India,2026-12-17T08:00:00Z
+C002,Daniel Kim,daniel.kim@example.com,South Korea,2026-12-17T08:05:00Z
+C003,Maya Singh,not-an-email,India,2026-12-17T08:10:00Z
+C002,Daniel Kim,daniel.kim@example.com,South Korea,2026-12-17T09:00:00Z
+C004,Leo Martin,leo.martin@example.com,France,2026-12-17T08:15:00Z
