@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/omega-agent.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/omega-agent.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "omega-agent-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "omega-agent-framework",
+            "role": "baseline",
+            "workflowId": "omega-agent-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/omega-agent-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "omega-agent-framework-omega-agent-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "omega-agent-framework",
+        "optimizer": "workflow",
+        "workflowId": "omega-agent-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/omega-agent-framework-omega-agent-workflow-workflow-eval.json"
+  ]
+}

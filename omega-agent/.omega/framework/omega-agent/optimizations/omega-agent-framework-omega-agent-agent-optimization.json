@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "description": "Baseline candidate generated from a code-first Omega agent.",
+      "id": "omega-agent-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "agentId": "omega-agent",
+            "bundleId": "omega-agent-framework",
+            "role": "baseline"
+          }
+        }
+      },
+      "spec": "../agents/omega-agent.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedScenarios": 0,
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "evalSuites": [
+    "../evals/omega-agent-framework-omega-agent-agent-eval.json"
+  ],
+  "id": "omega-agent-framework-omega-agent-agent-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "agentId": "omega-agent",
+        "bundleId": "omega-agent-framework",
+        "optimizer": "agent"
+      }
+    }
+  }
+}
