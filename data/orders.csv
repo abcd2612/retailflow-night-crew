@@ -1,0 +1,5 @@
+order_id,customer_id,status,order_date,updated_at
+O001,C001,completed,2026-12-17,2026-12-17T10:00:00Z
+O002,C002,pending,2026-12-17,2026-12-17T10:05:00Z
+O003,UNKNOWN,completed,2026-12-17,2026-12-17T10:10:00Z
+O004,C001,completed,not-a-date,2026-12-17T10:15:00Z
